@@ -1,0 +1,102 @@
+#projectlist, #contactlist{
+  list-style-type: none;
+}
+
+#projectlist a, #contactlist a{
+  color: darkorchid;
+  font-family: monospace;
+  font-size: larger;
+}
+
+#projectlist a:hover, #contactlist a:hover{
+  color: darkseagreen;
+}
+
+#skills{
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+
+@media screen and (max-width: 600px){
+  #skills {
+    grid-template-columns: auto;
+  }
+}
+
+@media screen and (min-width: 600px) and (max-width: 768px){
+  #skills{
+    grid-template-columns: auto auto;
+  }
+}
+
+
+#bar{
+  list-style-type: none;
+    margin: 0;
+    margin-bottom: 60px;
+  padding: 0;
+  display: flex;
+  background-color: darkorchid;
+  justify-content: right;
+  overflow: hidden;
+
+  position: sticky;
+  top: 0;
+  width: 100%;
+}
+
+#bar li{
+  float: right;
+  border-right: 1px solid #bbbbbb;
+}
+
+#bar li:last-child {
+  border-right: none;
+}
+
+#bar li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+
+}
+
+#bar li a:hover {
+  background-color: darkseagreen;
+}
+
+#skills li{
+  list-style-type:square;
+}
+#skills h3{
+  color:mediumpurple;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+p{
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  color: aliceblue;
+}
+
+h1{
+  color:mediumseagreen;
+  font-family: monospace;
+}
+
+h2{
+  font-style: bold;
+}
+
+.skillcard{
+  box-shadow: 0 4px 8px 0 rgba(0, 255, 115, 0.3);
+  transition: 0.3s;
+  padding: 2px 16px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
+
+.skillcard:hover {
+  box-shadow: 0 8px 16px 0 rgba(111, 0, 255, 0.6);
+}
